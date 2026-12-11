@@ -1,0 +1,6 @@
+{
+  "name": "두더지 정원 — 아케이드 두더지 잡기",
+  "description": "닉네임으로 즐기는 30초 아케이드 정원 두더지 잡기 게임과 Top 3 로컬 랭킹 보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
